@@ -1,0 +1,8 @@
+{
+  "name": "Korno Studio ",
+  "description": "A premium all-in-one gaming and AI hub for discovering official games and creating professional-grade AI images and videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
